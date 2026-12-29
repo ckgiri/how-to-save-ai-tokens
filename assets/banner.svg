@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-label="How to Save AI Tokens">
+<rect width="1200" height="300" rx="16" fill="#12343b"/>
+<g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<text x="64" y="118" font-size="62" font-weight="700" fill="#ffffff">How to Save</text>
+<text x="64" y="188" font-size="62" font-weight="700" fill="#ffffff">AI Tokens</text>
+<text x="66" y="236" font-size="26" fill="#b9d3d6">59 tips for Claude, ChatGPT, Cursor and more</text>
+<rect x="690" y="56" width="446" height="188" rx="16" fill="#ffffff"/>
+<text x="722" y="104" font-size="22" fill="#5c7478">One long chat, 20 questions</text>
+<rect x="722" y="118" width="382" height="26" rx="6" fill="#e07a5f"/>
+<text x="722" y="184" font-size="22" fill="#12343b" font-weight="600">Two chats, 10 questions each</text>
+<rect x="722" y="198" width="181" height="26" rx="6" fill="#3fa796"/>
+</g></svg>

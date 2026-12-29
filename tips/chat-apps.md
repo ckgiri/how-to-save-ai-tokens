@@ -1,4 +1,4 @@
-# ChatGPT, Claude and Gemini: how to make your limit last longer
+# How to make ChatGPT, Claude and Gemini limits last longer: 12 tips
 
 [← Back to the start](../README.md)
 
@@ -71,3 +71,7 @@ On paid plans, Claude can search your past chats and use memory. You do not have
 Google rates Deep Research and making images, music or video as "high" use.
 
 **Saves:** a normal question is rated ["very low"](https://support.google.com/gemini/answer/16275805?hl=en).
+
+---
+
+**Read next:** [What a token is](../help/what-is-a-token.md) · [Why your limit runs out](../help/limit-runs-out.md)

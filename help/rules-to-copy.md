@@ -1,4 +1,4 @@
-# Rules to copy into your project
+# CLAUDE.md and AGENTS.md rules that help save tokens
 
 [← Back to the start](../README.md)
 
@@ -43,3 +43,7 @@ Ask for this before you leave a long chat, then paste the answer into a new one:
 Write a note so a new chat can continue this work. At most 15 lines:
 the goal, what is done, what we decided and why, the files that matter, the next step.
 ```
+
+---
+
+**Read next:** [Claude Code tips](../tips/claude-code.md) · [Token saving myths](myths.md)

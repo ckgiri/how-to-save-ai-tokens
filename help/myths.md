@@ -1,4 +1,4 @@
-# Myths about saving tokens
+# Token saving tips that do not work: 8 myths
 
 [← Back to the start](../README.md)
 
@@ -37,3 +37,7 @@ Closed chats are not sent with new messages. If you use memory or chat search, p
 
 ### "Bigger context windows solved this"
 You can now fit more, and you still pay for all of it. A 1 million token window lets a chat get bigger. It does not make it cheaper.
+
+---
+
+**Read next:** [Rules to copy](rules-to-copy.md) · [The 10 quick wins](../README.md#10-quick-ways-to-save-ai-tokens)

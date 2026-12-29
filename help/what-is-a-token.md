@@ -1,4 +1,4 @@
-# What is a token?
+# What is a token in AI?
 
 [← Back to the start](../README.md)
 
@@ -39,3 +39,7 @@ Often, yes. The same text can need far more tokens in some languages than in Eng
 One 2026 study looked at the tokenizer of GPT-4o. Hindi needed [1.57 times](https://arxiv.org/html/2611.13058) as many tokens as English, Tamil 1.98 times and Odia 5.01 times. The older GPT-4 needed 4.78 times as many for Hindi. The study did not cover Claude or Gemini.
 
 You do not have to switch to English. Write in the language you think in, because a clear question saves more than a cheap one. (That is our opinion.)
+
+---
+
+**Read next:** [Why your limit runs out](limit-runs-out.md) · [The 10 quick wins](../README.md#10-quick-ways-to-save-ai-tokens)

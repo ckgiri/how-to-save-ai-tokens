@@ -1,4 +1,4 @@
-# Claude Code: how to use fewer tokens
+# How to save tokens in Claude Code: 19 tips
 
 [← Back to the start](../README.md)
 
@@ -108,3 +108,7 @@ A `/loop` keeps running while you are away. Each run sends the full chat.
 Ask for the lines with errors, or the last 100 lines of a test run.
 
 **Saves:** Anthropic's example goes from [tens of thousands of tokens to hundreds](https://code.claude.com/docs/en/costs).
+
+---
+
+**Read next:** [Rules for your CLAUDE.md](../help/rules-to-copy.md) · [Why your limit runs out](../help/limit-runs-out.md)

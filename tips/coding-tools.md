@@ -1,4 +1,4 @@
-# Cursor, GitHub Copilot and Codex: how to use fewer tokens
+# How to use fewer tokens in Cursor, GitHub Copilot and Codex: 14 tips
 
 [← Back to the start](../README.md)
 
@@ -81,3 +81,7 @@ OpenAI says higher effort uses more of your allowance and does not always give a
 Fast usually uses more of your allowance. On the Pro 500 plan, Ultrafast uses 8 times the normal amount for some models.
 
 **Saves:** up to [8 times](https://help.openai.com/en/articles/20001516-managing-usage-with-gpt-6-astra-in-chatgpt-and-codex) in that case.
+
+---
+
+**Read next:** [Rules for AGENTS.md](../help/rules-to-copy.md) · [Why your limit runs out](../help/limit-runs-out.md)

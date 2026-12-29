@@ -1,4 +1,4 @@
-# APIs: how to pay less for your own app
+# How to reduce Claude, OpenAI and Gemini API costs: 14 tips
 
 [← Back to the start](../README.md)
 
@@ -87,3 +87,7 @@ Claude has a [free counting endpoint](https://platform.claude.com/docs/en/build-
 Do it on day one, in the billing settings. Use a separate key for each project, so you can see which one is growing.
 
 **Saves:** you from a loop that runs all night. This one is our opinion.
+
+---
+
+**Read next:** [What cached text is](../help/what-is-a-token.md#what-is-cached-text) · [Token saving myths](../help/myths.md)

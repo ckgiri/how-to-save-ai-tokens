@@ -239,6 +239,11 @@ Try the free habits first. A tool can also add its own text to every message, so
 
 </details>
 
+## More free guides
+
+- [Turn off AI training](https://github.com/ckgiri/turn-off-ai-training): stop apps from training AI on your data
+- [AI agent disasters](https://github.com/ckgiri/ai-agent-disasters): 40 true stories with sources
+
 ## How this was checked
 
 Checked on **30 December 2026**. Prices, limits and menus change often, so follow the source link before you make a big decision.
